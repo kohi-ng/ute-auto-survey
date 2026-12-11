@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+browser_profile/
+config.json
+.DS_Store
